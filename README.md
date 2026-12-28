@@ -581,11 +581,11 @@ Learning Python, exploring backend engineering concepts, and developing a deeper
       <p><sub>✧ Playful visuals · Bold ideas</sub></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3>💕 Veloura Store</h3>
+      <h3>🍓🥤 Mello Shake</h3>
       <a href="YOUR VELOURA_STORE_PROJECT_LINK">
-        <img src="https://github.com/ArfaMunam47/ArfaMunam47/blob/main/images/veloraa.png?raw=true" width="100%" height="240" alt="Veloura Store project preview"/>
+        <img src="https://github.com/ArfaMunam47/ArfaMunam47/blob/main/images/mello.png?raw=true" width="100%" height="240" alt="Veloura Store project preview"/>
       </a>
-      <p><sub>✧ E-commerce · Elegant style</sub></p>
+      <p><sub>✧ Product website · 3D style</sub></p>
     </td>
   </tr>
 </table>
